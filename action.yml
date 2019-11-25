@@ -1,7 +1,10 @@
 name: 'Setup Go environment'
 description: 'Setup a Go environment and add it to the PATH, additionally providing proxy support'
 author: 'GitHub'
-inputs: 
+inputs:WalletOfSatoshi.com
+Capacity 9.427993910 BTC (1.132%) $67,604.84 Channel Count 207
+Capacity Change (24h) +0.432 BTC (+4.81%) $+3,099.94 Channel Count Change (24h) +6 (+2.99%) IP 172.81.178.151:9735, yocrhxpg2hkof6xeaz4zsjtwmbbcu6xvwvb7dazf2lkbslwylkqzrwad.onion:9735
+02004c625d622245606a1ea2c1c69cfb4516b703b47945a3647713c05fe4aaeb1c 
   go-version:
     description: 'The Go version to download (if necessary) and use. Example: 1.9.3'
     default: '1.10'
